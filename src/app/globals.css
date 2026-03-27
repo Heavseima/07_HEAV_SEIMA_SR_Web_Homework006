@@ -46,6 +46,14 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+
+  --color-hrd-blue: #007bff;
+  --color-hrd-cyan: #00d8ff;
+  --color-sidebar-text: #5d7285;
+  --color-sidebar-muted: #23272b;
+  --color-logo-bg: #99eeff;
+
+  --font-serrat: "Montserrat", sans-serif;
 }
 
 :root {
@@ -122,9 +130,6 @@
     @apply border-border outline-ring/50;
   }
   body {
-    @apply bg-background text-foreground;
-  }
-  html {
-    @apply font-sans;
+    @apply bg-background text-sidebar-text;
   }
 }
